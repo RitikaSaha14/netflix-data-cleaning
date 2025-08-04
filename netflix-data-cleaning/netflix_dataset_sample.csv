@@ -1,0 +1,101 @@
+show_id,title,type,director,cast,country,date_added,release_year,rating,duration,listed_in,description
+s0001,Narcos 3,TV Show,Director 7,"Actor 9, Actor 45, Actor 77",United States,"June 22, 2020",2014,PG,10 Seasons,Action,This is a action tv show titled 'Narcos 3'.
+s0002,13 Reasons Why 5,Movie,Director 20,"Actor 30, Actor 97, Actor 14",South Korea,"May 27, 2022",2012,TV-MA,165 min,"Action, Drama","This is a action, drama movie titled '13 Reasons Why 5'."
+s0003,Stranger Things 2,TV Show,Director 16,"Actor 27, Actor 44, Actor 70",Spain,"September 16, 2021",2020,PG,5 Seasons,Documentary,This is a documentary tv show titled 'Stranger Things 2'.
+s0004,The Witcher 1,TV Show,Director 5,"Actor 33, Actor 34, Actor 3",United Kingdom,"December 19, 2019",2012,TV-14,2 Seasons,"Drama, Thriller","This is a drama, thriller tv show titled 'The Witcher 1'."
+s0005,Black Mirror 2,TV Show,Director 33,"Actor 53, Actor 69, Actor 49",India,"August 29, 2021",2021,TV-PG,10 Seasons,Sci-Fi,This is a sci-fi tv show titled 'Black Mirror 2'.
+s0006,Mindhunter 1,TV Show,Director 31,"Actor 30, Actor 69, Actor 87",Germany,"September 30, 2023",2022,TV-14,10 Seasons,"Thriller, Romance","This is a thriller, romance tv show titled 'Mindhunter 1'."
+s0007,Narcos 5,Movie,Director 17,"Actor 92, Actor 90, Actor 51",Spain,"June 18, 2020",2013,PG-13,159 min,"Sci-Fi, Action","This is a sci-fi, action movie titled 'Narcos 5'."
+s0008,Queen's Gambit 5,TV Show,Director 4,"Actor 23, Actor 93, Actor 79",United States,"March 09, 2021",2014,PG,1 Seasons,Comedy,This is a comedy tv show titled 'Queen's Gambit 5'.
+s0009,Sex Education 5,TV Show,Director 19,"Actor 64, Actor 100, Actor 67",Canada,"December 27, 2020",2022,PG-13,3 Seasons,Action,This is a action tv show titled 'Sex Education 5'.
+s0010,Dark 1,Movie,Director 15,"Actor 9, Actor 49, Actor 42",United Kingdom,"February 24, 2024",2005,R,101 min,Comedy,This is a comedy movie titled 'Dark 1'.
+s0011,The Office 4,TV Show,Director 32,"Actor 20, Actor 51, Actor 81",Canada,"March 23, 2019",2020,PG-13,3 Seasons,Drama,This is a drama tv show titled 'The Office 4'.
+s0012,Stranger Things 3,Movie,Director 3,"Actor 2, Actor 70, Actor 22",Canada,"August 04, 2018",2006,PG,167 min,Thriller,This is a thriller movie titled 'Stranger Things 3'.
+s0013,Friends 1,Movie,Director 34,"Actor 51, Actor 85, Actor 54",India,"February 27, 2016",2015,TV-14,123 min,"Documentary, Action","This is a documentary, action movie titled 'Friends 1'."
+s0014,Black Mirror 3,Movie,Director 2,"Actor 4, Actor 27, Actor 23",Spain,"May 14, 2018",2016,R,92 min,"Sci-Fi, Action","This is a sci-fi, action movie titled 'Black Mirror 3'."
+s0015,Mindhunter 1,TV Show,Director 22,"Actor 4, Actor 22, Actor 59",Canada,"January 20, 2015",2000,R,10 Seasons,"Sci-Fi, Comedy","This is a sci-fi, comedy tv show titled 'Mindhunter 1'."
+s0016,Queen's Gambit 3,TV Show,Director 15,"Actor 44, Actor 43, Actor 55",India,"December 31, 2023",2008,TV-14,3 Seasons,Comedy,This is a comedy tv show titled 'Queen's Gambit 3'.
+s0017,Money Heist 4,Movie,Director 1,"Actor 42, Actor 29, Actor 45",United Kingdom,"November 17, 2017",2002,PG,82 min,Action,This is a action movie titled 'Money Heist 4'.
+s0018,Ozark 5,TV Show,Director 40,"Actor 55, Actor 5, Actor 73",United Kingdom,"November 02, 2015",2011,TV-MA,6 Seasons,Action,This is a action tv show titled 'Ozark 5'.
+s0019,Bridgerton 2,Movie,Director 23,"Actor 53, Actor 19, Actor 99",India,"October 26, 2020",2009,R,141 min,Thriller,This is a thriller movie titled 'Bridgerton 2'.
+s0020,You 5,Movie,Director 2,"Actor 14, Actor 53, Actor 77",Spain,"March 16, 2023",2007,PG,178 min,Sci-Fi,This is a sci-fi movie titled 'You 5'.
+s0021,Bridgerton 4,Movie,Director 47,"Actor 21, Actor 31, Actor 50",Germany,"June 20, 2024",2007,TV-14,175 min,"Documentary, Thriller","This is a documentary, thriller movie titled 'Bridgerton 4'."
+s0022,Friends 2,TV Show,Director 8,"Actor 97, Actor 46, Actor 72",Canada,"June 07, 2017",2001,PG,4 Seasons,"Romance, Comedy","This is a romance, comedy tv show titled 'Friends 2'."
+s0023,The Office 5,Movie,Director 38,"Actor 94, Actor 64, Actor 29",India,"March 14, 2015",2003,TV-PG,93 min,Thriller,This is a thriller movie titled 'The Office 5'.
+s0024,Sex Education 4,TV Show,Director 38,"Actor 23, Actor 75, Actor 65",India,"June 19, 2016",2008,PG,2 Seasons,"Drama, Thriller","This is a drama, thriller tv show titled 'Sex Education 4'."
+s0025,Sex Education 1,TV Show,Director 44,"Actor 43, Actor 93, Actor 21",United States,"October 12, 2022",2023,PG,2 Seasons,Documentary,This is a documentary tv show titled 'Sex Education 1'.
+s0026,Sex Education 4,TV Show,Director 36,"Actor 64, Actor 60, Actor 14",India,"November 20, 2020",2022,TV-PG,7 Seasons,Thriller,This is a thriller tv show titled 'Sex Education 4'.
+s0027,Breaking Bad 2,Movie,Director 36,"Actor 38, Actor 24, Actor 23",India,"January 29, 2016",2015,PG-13,98 min,Romance,This is a romance movie titled 'Breaking Bad 2'.
+s0028,Ozark 2,Movie,Director 23,"Actor 7, Actor 11, Actor 28",Canada,"May 27, 2021",2021,TV-14,171 min,"Action, Comedy","This is a action, comedy movie titled 'Ozark 2'."
+s0029,Lucifer 4,Movie,Director 45,"Actor 14, Actor 76, Actor 85",United States,"October 18, 2015",2012,TV-MA,100 min,"Comedy, Thriller","This is a comedy, thriller movie titled 'Lucifer 4'."
+s0030,Stranger Things 2,Movie,Director 25,"Actor 51, Actor 16, Actor 38",United Kingdom,"January 18, 2016",2008,PG-13,120 min,"Action, Thriller","This is a action, thriller movie titled 'Stranger Things 2'."
+s0031,Friends 1,Movie,Director 50,"Actor 84, Actor 17, Actor 9",United States,"January 21, 2020",2021,TV-PG,164 min,Sci-Fi,This is a sci-fi movie titled 'Friends 1'.
+s0032,Sex Education 3,TV Show,Director 48,"Actor 32, Actor 73, Actor 36",United Kingdom,"January 29, 2024",2006,TV-MA,10 Seasons,"Comedy, Documentary","This is a comedy, documentary tv show titled 'Sex Education 3'."
+s0033,Queen's Gambit 4,TV Show,Director 44,"Actor 98, Actor 26, Actor 60",United States,"January 15, 2015",2018,TV-MA,6 Seasons,"Drama, Action","This is a drama, action tv show titled 'Queen's Gambit 4'."
+s0034,Black Mirror 5,Movie,Director 15,"Actor 62, Actor 86, Actor 62",United Kingdom,"August 19, 2022",2014,R,80 min,Romance,This is a romance movie titled 'Black Mirror 5'.
+s0035,Narcos 2,TV Show,Director 28,"Actor 98, Actor 9, Actor 93",India,"March 08, 2017",2001,TV-PG,1 Seasons,"Action, Comedy","This is a action, comedy tv show titled 'Narcos 2'."
+s0036,Mindhunter 5,Movie,Director 18,"Actor 61, Actor 41, Actor 1",United Kingdom,"June 21, 2018",2019,PG,103 min,Documentary,This is a documentary movie titled 'Mindhunter 5'.
+s0037,Black Mirror 3,Movie,Director 27,"Actor 87, Actor 32, Actor 100",United Kingdom,"February 25, 2023",2019,TV-14,87 min,"Comedy, Sci-Fi","This is a comedy, sci-fi movie titled 'Black Mirror 3'."
+s0038,The Witcher 2,TV Show,Director 26,"Actor 46, Actor 40, Actor 56",South Korea,"July 14, 2022",2023,TV-MA,3 Seasons,Sci-Fi,This is a sci-fi tv show titled 'The Witcher 2'.
+s0039,Sex Education 4,TV Show,Director 2,"Actor 56, Actor 47, Actor 98",Canada,"January 05, 2019",2013,TV-PG,7 Seasons,"Documentary, Action","This is a documentary, action tv show titled 'Sex Education 4'."
+s0040,Mindhunter 4,Movie,Director 13,"Actor 46, Actor 9, Actor 34",Germany,"June 17, 2018",2015,TV-PG,147 min,"Thriller, Sci-Fi","This is a thriller, sci-fi movie titled 'Mindhunter 4'."
+s0041,Friends 1,Movie,Director 10,"Actor 30, Actor 64, Actor 73",South Korea,"August 05, 2017",2013,TV-MA,166 min,"Action, Drama","This is a action, drama movie titled 'Friends 1'."
+s0042,Bridgerton 4,Movie,Director 35,"Actor 8, Actor 95, Actor 38",Canada,"January 11, 2022",2006,TV-PG,154 min,"Romance, Documentary","This is a romance, documentary movie titled 'Bridgerton 4'."
+s0043,13 Reasons Why 1,Movie,Director 47,"Actor 35, Actor 96, Actor 42",South Korea,"October 11, 2015",2004,R,102 min,"Romance, Thriller","This is a romance, thriller movie titled '13 Reasons Why 1'."
+s0044,Queen's Gambit 4,TV Show,Director 17,"Actor 75, Actor 58, Actor 40",Germany,"January 16, 2016",2009,PG,3 Seasons,Documentary,This is a documentary tv show titled 'Queen's Gambit 4'.
+s0045,Squid Game 1,Movie,Director 40,"Actor 21, Actor 5, Actor 28",Canada,"October 19, 2015",2012,TV-MA,155 min,Comedy,This is a comedy movie titled 'Squid Game 1'.
+s0046,Friends 5,TV Show,Director 24,"Actor 4, Actor 58, Actor 7",United States,"May 28, 2020",2002,TV-PG,5 Seasons,Sci-Fi,This is a sci-fi tv show titled 'Friends 5'.
+s0047,Lucifer 4,TV Show,Director 48,"Actor 98, Actor 44, Actor 22",Canada,"May 22, 2023",2000,PG,7 Seasons,Documentary,This is a documentary tv show titled 'Lucifer 4'.
+s0048,You 4,TV Show,Director 38,"Actor 28, Actor 22, Actor 88",Canada,"July 01, 2022",2018,PG,3 Seasons,Romance,This is a romance tv show titled 'You 4'.
+s0049,Squid Game 2,Movie,Director 24,"Actor 84, Actor 83, Actor 30",United Kingdom,"February 17, 2018",2023,TV-MA,91 min,"Drama, Sci-Fi","This is a drama, sci-fi movie titled 'Squid Game 2'."
+s0050,The Office 2,Movie,Director 3,"Actor 75, Actor 50, Actor 9",United Kingdom,"March 17, 2023",2013,TV-MA,146 min,Drama,This is a drama movie titled 'The Office 2'.
+s0051,The Office 3,Movie,Director 13,"Actor 62, Actor 27, Actor 25",United Kingdom,"January 01, 2024",2022,PG,129 min,Documentary,This is a documentary movie titled 'The Office 3'.
+s0052,Black Mirror 5,Movie,Director 45,"Actor 64, Actor 89, Actor 2",South Korea,"August 25, 2022",2003,TV-MA,172 min,Action,This is a action movie titled 'Black Mirror 5'.
+s0053,Mindhunter 1,TV Show,Director 44,"Actor 94, Actor 64, Actor 90",United Kingdom,"November 07, 2017",2000,TV-MA,3 Seasons,Documentary,This is a documentary tv show titled 'Mindhunter 1'.
+s0054,Peaky Blinders 2,TV Show,Director 5,"Actor 93, Actor 57, Actor 49",United Kingdom,"April 02, 2023",2012,PG-13,10 Seasons,Comedy,This is a comedy tv show titled 'Peaky Blinders 2'.
+s0055,Ozark 4,TV Show,Director 27,"Actor 85, Actor 22, Actor 65",Germany,"August 06, 2021",2013,TV-MA,8 Seasons,Action,This is a action tv show titled 'Ozark 4'.
+s0056,Ozark 2,Movie,Director 43,"Actor 64, Actor 66, Actor 71",Germany,"July 01, 2019",2007,TV-14,167 min,Documentary,This is a documentary movie titled 'Ozark 2'.
+s0057,13 Reasons Why 1,Movie,Director 8,"Actor 1, Actor 25, Actor 76",United Kingdom,"February 27, 2021",2014,PG-13,106 min,Comedy,This is a comedy movie titled '13 Reasons Why 1'.
+s0058,13 Reasons Why 1,Movie,Director 10,"Actor 80, Actor 78, Actor 50",United Kingdom,"August 25, 2016",2021,TV-PG,116 min,Documentary,This is a documentary movie titled '13 Reasons Why 1'.
+s0059,13 Reasons Why 2,Movie,Director 2,"Actor 38, Actor 94, Actor 53",South Korea,"January 29, 2017",2012,R,164 min,"Sci-Fi, Drama","This is a sci-fi, drama movie titled '13 Reasons Why 2'."
+s0060,Breaking Bad 5,TV Show,Director 9,"Actor 59, Actor 46, Actor 46",United Kingdom,"October 28, 2023",2021,TV-14,2 Seasons,"Thriller, Documentary","This is a thriller, documentary tv show titled 'Breaking Bad 5'."
+s0061,Ozark 2,Movie,Director 45,"Actor 30, Actor 2, Actor 76",South Korea,"February 28, 2018",2017,TV-14,172 min,Romance,This is a romance movie titled 'Ozark 2'.
+s0062,Ozark 1,TV Show,Director 41,"Actor 53, Actor 98, Actor 70",South Korea,"July 25, 2022",2011,TV-14,3 Seasons,"Comedy, Thriller","This is a comedy, thriller tv show titled 'Ozark 1'."
+s0063,Friends 3,TV Show,Director 13,"Actor 37, Actor 80, Actor 76",India,"February 20, 2018",2013,TV-14,1 Seasons,"Romance, Drama","This is a romance, drama tv show titled 'Friends 3'."
+s0064,You 5,TV Show,Director 40,"Actor 27, Actor 30, Actor 69",South Korea,"April 21, 2022",2012,PG-13,10 Seasons,Drama,This is a drama tv show titled 'You 5'.
+s0065,Ozark 2,Movie,Director 12,"Actor 41, Actor 83, Actor 42",United Kingdom,"February 14, 2015",2021,PG,134 min,"Drama, Comedy","This is a drama, comedy movie titled 'Ozark 2'."
+s0066,Money Heist 3,Movie,Director 23,"Actor 99, Actor 90, Actor 58",Germany,"December 24, 2022",2001,PG-13,110 min,"Sci-Fi, Documentary","This is a sci-fi, documentary movie titled 'Money Heist 3'."
+s0067,Black Mirror 4,TV Show,Director 24,"Actor 60, Actor 97, Actor 82",United Kingdom,"May 22, 2015",2003,TV-MA,10 Seasons,"Action, Sci-Fi","This is a action, sci-fi tv show titled 'Black Mirror 4'."
+s0068,The Witcher 1,TV Show,Director 8,"Actor 66, Actor 87, Actor 7",Spain,"March 20, 2019",2022,R,3 Seasons,"Comedy, Drama","This is a comedy, drama tv show titled 'The Witcher 1'."
+s0069,You 5,TV Show,Director 49,"Actor 47, Actor 15, Actor 84",India,"June 06, 2021",2013,TV-MA,8 Seasons,"Drama, Romance","This is a drama, romance tv show titled 'You 5'."
+s0070,Money Heist 1,Movie,Director 37,"Actor 18, Actor 62, Actor 100",Germany,"July 26, 2018",2023,R,148 min,Thriller,This is a thriller movie titled 'Money Heist 1'.
+s0071,Black Mirror 3,Movie,Director 40,"Actor 90, Actor 80, Actor 80",United Kingdom,"September 09, 2017",2002,TV-MA,168 min,Action,This is a action movie titled 'Black Mirror 3'.
+s0072,Ozark 2,TV Show,Director 28,"Actor 91, Actor 75, Actor 68",South Korea,"August 18, 2016",2003,TV-PG,10 Seasons,"Action, Sci-Fi","This is a action, sci-fi tv show titled 'Ozark 2'."
+s0073,Stranger Things 2,Movie,Director 13,"Actor 11, Actor 89, Actor 91",United Kingdom,"March 17, 2021",2007,PG-13,154 min,Documentary,This is a documentary movie titled 'Stranger Things 2'.
+s0074,Sex Education 5,TV Show,Director 43,"Actor 35, Actor 79, Actor 83",United Kingdom,"April 21, 2023",2006,PG,3 Seasons,"Sci-Fi, Action","This is a sci-fi, action tv show titled 'Sex Education 5'."
+s0075,Money Heist 4,TV Show,Director 34,"Actor 100, Actor 9, Actor 8",United Kingdom,"October 18, 2019",2020,TV-PG,1 Seasons,Action,This is a action tv show titled 'Money Heist 4'.
+s0076,You 4,Movie,Director 39,"Actor 2, Actor 11, Actor 55",Spain,"April 11, 2015",2013,TV-14,81 min,Action,This is a action movie titled 'You 4'.
+s0077,13 Reasons Why 1,Movie,Director 46,"Actor 55, Actor 18, Actor 76",South Korea,"November 08, 2016",2013,R,178 min,"Drama, Comedy","This is a drama, comedy movie titled '13 Reasons Why 1'."
+s0078,Dark 2,Movie,Director 13,"Actor 29, Actor 16, Actor 51",Canada,"November 12, 2021",2001,PG-13,86 min,Drama,This is a drama movie titled 'Dark 2'.
+s0079,Stranger Things 4,Movie,Director 14,"Actor 32, Actor 77, Actor 78",Canada,"May 01, 2015",2012,PG-13,116 min,"Drama, Documentary","This is a drama, documentary movie titled 'Stranger Things 4'."
+s0080,The Witcher 4,TV Show,Director 15,"Actor 19, Actor 30, Actor 54",South Korea,"August 01, 2016",2000,R,7 Seasons,Comedy,This is a comedy tv show titled 'The Witcher 4'.
+s0081,Mindhunter 2,TV Show,Director 43,"Actor 29, Actor 87, Actor 62",South Korea,"October 31, 2015",2001,PG-13,10 Seasons,"Romance, Comedy","This is a romance, comedy tv show titled 'Mindhunter 2'."
+s0082,Peaky Blinders 1,TV Show,Director 38,"Actor 84, Actor 14, Actor 58",South Korea,"April 04, 2021",2018,TV-MA,5 Seasons,"Thriller, Action","This is a thriller, action tv show titled 'Peaky Blinders 1'."
+s0083,Money Heist 3,Movie,Director 49,"Actor 4, Actor 60, Actor 84",South Korea,"March 08, 2024",2012,TV-PG,151 min,Action,This is a action movie titled 'Money Heist 3'.
+s0084,Peaky Blinders 4,TV Show,Director 14,"Actor 89, Actor 35, Actor 85",United States,"November 19, 2017",2001,TV-MA,4 Seasons,Documentary,This is a documentary tv show titled 'Peaky Blinders 4'.
+s0085,Sex Education 3,Movie,Director 32,"Actor 67, Actor 89, Actor 12",South Korea,"October 03, 2015",2004,PG,84 min,"Action, Drama","This is a action, drama movie titled 'Sex Education 3'."
+s0086,Mindhunter 1,Movie,Director 27,"Actor 68, Actor 18, Actor 4",South Korea,"August 23, 2022",2022,R,176 min,Action,This is a action movie titled 'Mindhunter 1'.
+s0087,Peaky Blinders 5,Movie,Director 8,"Actor 72, Actor 57, Actor 67",South Korea,"June 02, 2021",2004,R,137 min,"Drama, Sci-Fi","This is a drama, sci-fi movie titled 'Peaky Blinders 5'."
+s0088,Narcos 5,TV Show,Director 26,"Actor 65, Actor 26, Actor 86",India,"June 18, 2020",2006,PG,4 Seasons,"Romance, Comedy","This is a romance, comedy tv show titled 'Narcos 5'."
+s0089,Stranger Things 1,TV Show,Director 45,"Actor 44, Actor 43, Actor 30",United Kingdom,"November 02, 2015",2008,TV-PG,2 Seasons,Sci-Fi,This is a sci-fi tv show titled 'Stranger Things 1'.
+s0090,The Office 3,TV Show,Director 26,"Actor 92, Actor 34, Actor 54",United States,"March 24, 2020",2008,TV-PG,2 Seasons,Comedy,This is a comedy tv show titled 'The Office 3'.
+s0091,Black Mirror 4,Movie,Director 11,"Actor 51, Actor 32, Actor 95",India,"January 08, 2018",2021,TV-PG,135 min,Sci-Fi,This is a sci-fi movie titled 'Black Mirror 4'.
+s0092,You 4,Movie,Director 7,"Actor 33, Actor 47, Actor 10",Germany,"July 08, 2023",2023,TV-MA,131 min,Action,This is a action movie titled 'You 4'.
+s0093,Friends 3,Movie,Director 21,"Actor 60, Actor 33, Actor 96",Spain,"June 16, 2024",2011,PG-13,95 min,Romance,This is a romance movie titled 'Friends 3'.
+s0094,Stranger Things 3,TV Show,Director 29,"Actor 81, Actor 43, Actor 14",India,"April 04, 2015",2016,TV-14,2 Seasons,Documentary,This is a documentary tv show titled 'Stranger Things 3'.
+s0095,Peaky Blinders 2,Movie,Director 36,"Actor 64, Actor 73, Actor 13",United States,"March 12, 2021",2015,R,152 min,Documentary,This is a documentary movie titled 'Peaky Blinders 2'.
+s0096,Peaky Blinders 1,TV Show,Director 27,"Actor 86, Actor 90, Actor 83",Spain,"August 16, 2015",2007,PG,2 Seasons,Thriller,This is a thriller tv show titled 'Peaky Blinders 1'.
+s0097,Money Heist 5,Movie,Director 37,"Actor 23, Actor 62, Actor 86",South Korea,"January 10, 2021",2012,PG-13,162 min,Sci-Fi,This is a sci-fi movie titled 'Money Heist 5'.
+s0098,The Crown 2,TV Show,Director 23,"Actor 47, Actor 3, Actor 13",United Kingdom,"July 06, 2022",2001,TV-PG,3 Seasons,Documentary,This is a documentary tv show titled 'The Crown 2'.
+s0099,Money Heist 1,TV Show,Director 22,"Actor 16, Actor 26, Actor 3",Germany,"July 08, 2016",2005,TV-MA,9 Seasons,"Documentary, Action","This is a documentary, action tv show titled 'Money Heist 1'."
+s0100,Ozark 5,TV Show,Director 6,"Actor 91, Actor 51, Actor 51",Spain,"June 13, 2016",2002,PG-13,8 Seasons,Sci-Fi,This is a sci-fi tv show titled 'Ozark 5'.
